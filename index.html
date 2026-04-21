@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes Landing Page</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .card {
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+      padding: 20px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .card:hover {
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .card-title {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .card-description {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .card-icon {
+      font-size: 36px;
+      color: #333;
+    }
+    .centered-button {
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="awa">Accélérez votre succès avec nos services innovants</h1>
+  </header>
+  <main>
+    <div class="container">
+      <h2>Nos services innovants</h2>
+      <p>Voici un paragraphe pour ma landing page.</p>
+      <button id="myButton" class="centered-button">Appuyer sur le bouton</button>
+      <div id="welcomeMessage" class="hidden">
+        <h3>Bienvenue sur ma landing page !</h3>
+      </div>
+    </div>
+   <section id="services">
+  <h2>Transformez vos idées en réalités avec nos services innovants</h2>
+  <div class="card">
+    <h3 class="card-title">Développement Web</h3>
+    <p class="card-description">Création de sites web modernes et responsives.</p>
+    <i class="card-icon fas fa-code"></i>
+    <button class="card-button">Découvrez nos services</button>
+  </div>
+  <div class="card">
+    <h3 class="card-title">Marketing Digital</h3>
+    <p class="card-description">Stratégie et exécution de campagnes marketing digitales.</p>
+    <i class="card-icon fas fa-chart-area"></i>
+    <button class="card-button">Découvrez nos services</button>
+  </div>
+  <div class="card">
+    <h3 class="card-title">Formation Web</h3>
+    <p class="card-description">Formation en développement web et marketing digital.</p>
+    <i class="card-icon fas fa-users"></i>
+    <button class="card-button">Découvrez nos services</button>
+  </div>
+</section>
+  </main>
+  <footer>
+    <p>&copy; 2022 Mes Landing Page</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
